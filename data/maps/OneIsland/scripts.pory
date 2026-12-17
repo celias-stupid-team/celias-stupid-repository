@@ -272,7 +272,7 @@ script OneIsland_Kaylee {
 		release
 		end
 	}
-	if(!flag(FLAG_TEMP_3)) {
+	if(!flag(FLAG_FOUND_KAYLEE)) {
 		applymovement(LOCALID_KAILEE, moves(
 			face_down
 		))
@@ -340,7 +340,8 @@ script OneIsland_Kaylee {
 		closemessage
 	}
 
-	setflag(FLAG_TEMP_3)
+	setflag(FLAG_FOUND_KAYLEE)
+	setflag(FLAG_CSR_TALKED_TO_JYNX_GUY)
 	special(IsPlayerNameKaylee)
 	if(var(VAR_RESULT) && checkplayergender == FEMALE) {
 		msgbox(

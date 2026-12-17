@@ -947,6 +947,14 @@ PokedexRating_Text_HintArticuno::
 	.string "Maybe you can trick him and learn\n"
 	.string "the secret yourself?$"
 
+PokedexRating_Text_HintKaylee::
+	.string "In ONE ISLAND, you found a bunch of\n"
+	.string "dancers trying to hatch an EGG.\l"
+	.string "The dancers all shared one trait.\p"
+	.string "What did they have in common, and\n"
+	.string "what do you have that fits that\l"
+	.string "pattern?$"
+
 PokedexRating_Text_HintVaporeon::
 	.string "MOLTRES evolve with a FIRE STONE?\n"
 	.string "And ZAPDOS with a THUNDER STONE?\l"

@@ -796,7 +796,13 @@ script GetOakPCPokedexMessage {
 		case SPECIES_JIRACHI: 
 			 msgbox(PokedexRating_Text_HintJirachi)
 		case SPECIES_ARTICUNO: 
+			if(flag(FLAG_FOUND_KAYLEE)) {
+			 msgbox(PokedexRating_Text_HintKaylee)
+
+			} else {
 			 msgbox(PokedexRating_Text_HintArticuno)
+
+			}
 		case SPECIES_ESPEON: 
 			 msgbox(PokedexRating_Text_HintVaporeon)
 		case SPECIES_ZAPDOS: 

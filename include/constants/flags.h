@@ -1340,7 +1340,7 @@
 #define FLAG_GOT_SHINY_ZUBAT               0x4D7
 #define FLAG_READ_THE_GUORL               0x4D8
 #define FLAG_TRIED_QUESTIONNAIRE               0x4D9
-#define FLAG_0x4DA               0x4DA
+#define FLAG_FOUND_KAYLEE               0x4DA
 #define FLAG_0x4DB               0x4DB
 #define FLAG_0x4DC               0x4DC
 #define FLAG_0x4DD               0x4DD

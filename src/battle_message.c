@@ -2059,7 +2059,7 @@ void BufferStringBattle(u16 stringId)
                     ||  gBattleMoves[sBattleMsgDataPtr->currentMove].type == TYPE_DARK)  {
                         FlagSet(FLAG_SHINY_CATERPIE_SPAWNS);
                     }
-                    if(sBattleMsgDataPtr->currentMove == MOVE_CONFUSION) {
+                    if(sBattleMsgDataPtr->currentMove == MOVE_CONFUSION || sBattleMsgDataPtr->currentMove == MOVE_PSY_WIND) {
                         BattleStopLowHpSound();
                         RunScriptImmediately(FadeSongAndPlayVictory); //MUS_CSR_DRILL_DOZER
                         FlagSet(FLAG_SYS_CSR_VICTORY);
