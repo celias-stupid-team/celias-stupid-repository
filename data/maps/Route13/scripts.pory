@@ -37,7 +37,7 @@ script Route13_SignItem {
 		setvar(VAR_LAST_TALKED, 30)
 		finditem(ITEM_ZINC)
 	} else {
-		msgbox("There's nothing here… {PAUSE 20}yet.\n", MSGBOX_DEFAULT)
+		msgbox("There isn't anything here… {PAUSE 20}yet.\n", MSGBOX_DEFAULT)
 			release
 	}
 }
@@ -120,7 +120,7 @@ script Route13_Artist {
 }
 
 script Route13_Artist_Two {
-	msgbox("At long last, I have completed\nmy life's work!\pI've painted photorealistic,\nanimated water behind the trees!", MSGBOX_NPC)
+	msgbox("At long last, I have completed\nmy life's work!\pI've painted photorealistic,\nanimated water behind the trees!\lMy genius continues to impress!\pYes, the water back there is\ncompletely intentional and not the\lresult of a developer oversight.\pHow could you possibly imply such\na thing about my artistic vision?", MSGBOX_NPC)
 	end
 }
 
@@ -595,7 +595,7 @@ script CeliaSecrets_Bonus_PayDayTM {
 }
 
 script CeliaSecrets_Bonus_ShinyGun {
-	msgbox("In retrospect, this shiny was\nprobably a little too easy.\pOh well.\n", MSGBOX_NPC)
+	msgbox("No more shiny here!\nIt was way too easy.", MSGBOX_NPC)
 }
 
 script CeliaSecrets_Bonus_TauntTM {

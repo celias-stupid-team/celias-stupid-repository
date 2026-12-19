@@ -5000,6 +5000,7 @@ static void Cmd_playstatchangeanimation(void)
                 else if (!gSideTimers[GET_BATTLER_SIDE(gActiveBattler)].mistTimer
                         && gBattleMons[gActiveBattler].ability != ABILITY_CLEAR_BODY
                         && gBattleMons[gActiveBattler].ability != ABILITY_WHITE_SMOKE
+                        && gBattleMons[gActiveBattler].ability != ABILITY_RECHARGE
                         && gBattleMons[gActiveBattler].ability != ABILITY_FREE_SHINY
 
                         && !(gBattleMons[gActiveBattler].ability == ABILITY_KEEN_EYE && currStat == STAT_ACC)
@@ -6239,7 +6240,7 @@ static void Cmd_switchineffects(void)
     {
         // There is a hack here in pokeemerald to ensure the truant counter will be 0 when the battler's next turn starts.
         // The truant counter is not updated in the case where a mon switches in after a lost judgement in the battle arena.
-        if (gBattleMons[gActiveBattler].ability == ABILITY_TRUANT)
+        if (gBattleMons[gActiveBattler].ability == ABILITY_RAIN_DISH)
         // //if (gBattleMons[gActiveBattler].ability == ABILITY_TRUANT && !gDisableStructs[gActiveBattler].truantSwitchInHack) // In pokeemerald.
              gDisableStructs[gActiveBattler].truantCounter = 1;
 
@@ -8254,7 +8255,9 @@ static u8 ChangeStatBuffs(s8 statValue, u8 statId, u8 flags, const u8 *BS_ptr)
             return STAT_CHANGE_DIDNT_WORK;
         }
         else if ((gBattleMons[gActiveBattler].ability == ABILITY_CLEAR_BODY
-                  || gBattleMons[gActiveBattler].ability == ABILITY_WHITE_SMOKE || gBattleMons[gActiveBattler].ability == ABILITY_FREE_SHINY)
+                  || gBattleMons[gActiveBattler].ability == ABILITY_WHITE_SMOKE 
+                  || gBattleMons[gActiveBattler].ability == ABILITY_RECHARGE 
+                  || gBattleMons[gActiveBattler].ability == ABILITY_FREE_SHINY)
                  && !certain && gCurrentMove != MOVE_CURSE)
         {
             if (flags == STAT_CHANGE_ALLOW_PTR)
@@ -8933,12 +8936,14 @@ static void Cmd_weatherdamage(void)
         }
         if (gBattleWeather & B_WEATHER_SHADOW_SKY)
         {
-            if (!IS_BATTLER_OF_TYPE(gBattlerAttacker, TYPE_SHADOW) && !gSpeciesInfo[gBattleMons[gBattlerAttacker].species].isShadowType)
+            if (!(gBattleMons[gBattlerAttacker].species == SPECIES_CASTFORM) && !gSpeciesInfo[gBattleMons[gBattlerAttacker].species].isShadowType)
             {
                 gBattleMoveDamage = gBattleMons[gBattlerAttacker].maxHP;
             }
             else
             {
+                //DebugPrintf("Species %d", gBattleMons[gBattlerAttacker].species);
+                //DebugPrintf("Castform %d", SPECIES_CASTFORM);
                 gBattleMoveDamage = 0;
             }
         }
@@ -13735,6 +13740,16 @@ void BS_SetBattleAnimTarget(void)
 
     gBattleSpritesDataPtr->animationData->animTargetOverride = GetBattlerForBattleScript(cmd->battler);
     gBattleSpritesDataPtr->animationData->animTargetOverrideActive = TRUE; // override is being read in TryHandleLaunchBattleTableAnimation()
+    gBattlescriptCurrInstr = cmd->nextInstr;
+}
+
+void BS_Fishure(void)
+{
+    NATIVE_ARGS();
+    gHitMarker &= ~HITMARKER_ATTACKSTRING_PRINTED;
+    gCurrentMove = MOVE_BITE;
+    gBattlerTarget = GetMoveTarget(gCurrentMove, NO_TARGET_OVERRIDE);
+    BattleScriptPush(gBattleScriptsForMoveEffects[gBattleMoves[gCurrentMove].effect]);
     gBattlescriptCurrInstr = cmd->nextInstr;
 }
 

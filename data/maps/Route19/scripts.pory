@@ -1098,7 +1098,7 @@ script GreatSea_Buoy_OneIsland {
 	signmsg
 	msgbox(
 	"{DOWN_ARROW} SEAFOAM ISLANDS\n"
-	"{RIGHT_ARROW} ROUTE 19", MSGBOX_DEFAULT)
+	"{RIGHT_ARROW} FUSHCIA CITY", MSGBOX_DEFAULT)
 	normalmsg
 	release
 }
@@ -1193,6 +1193,7 @@ script GreatSea_Buoy_AetherRight {
 }
 script GreatSea_Buoy_AetherTop {
 	lock
+	setflag(FLAG_READ_THE_GUORL)
 	msgbox(
 	"It's a guorl…\n"
 	"", MSGBOX_DEFAULT)

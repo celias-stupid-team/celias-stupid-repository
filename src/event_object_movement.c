@@ -657,6 +657,10 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_MASQUERADE  0x11E5
 #define OBJ_EVENT_PAL_TAG_SOBREROLASS  0x11E6
 #define OBJ_EVENT_PAL_TAG_HONEDGE  0x11E7
+#define OBJ_EVENT_PAL_TAG_GUNLESSTHER  0x11E8
+#define OBJ_EVENT_PAL_TAG_GUNTHER_BODY  0x11E9
+#define OBJ_EVENT_PAL_TAG_CIRCUMCISION  0x11EA
+#define OBJ_EVENT_PAL_TAG_WRENCH  0x11EB
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
 #include "data/object_events/object_event_graphics_info_pointers.h"
@@ -886,6 +890,10 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_MASQUERADE,             OBJ_EVENT_PAL_TAG_MASQUERADE},
     {gObjectEventPal_SOBREROLASS,             OBJ_EVENT_PAL_TAG_SOBREROLASS},
     {gObjectEventPal_HONEDGE,             OBJ_EVENT_PAL_TAG_HONEDGE},
+    {gObjectEventPal_GUNLESSTHER,             OBJ_EVENT_PAL_TAG_GUNLESSTHER},
+    {gObjectEventPal_GUNTHER_BODY,             OBJ_EVENT_PAL_TAG_GUNTHER_BODY},
+    {gObjectEventPal_CIRCUMCISION,             OBJ_EVENT_PAL_TAG_CIRCUMCISION},
+    {gObjectEventPal_WRENCH,             OBJ_EVENT_PAL_TAG_WRENCH},
     {NULL,                                    OBJ_EVENT_PAL_TAG_NONE},
 };
 
@@ -9004,7 +9012,7 @@ static u8 ObjectEventCheckForReflectiveSurface(struct ObjectEvent *objEvent)
 
 static u8 GetReflectionTypeByMetatileBehavior(u32 behavior)
 {
-    if (MetatileBehavior_IsIce(behavior))
+    if (MetatileBehavior_IsIce(behavior) || behavior == MB_REFLECTIVE_FLOOR)
         return 1;
     else if (MetatileBehavior_IsReflective(behavior))
         return 2;

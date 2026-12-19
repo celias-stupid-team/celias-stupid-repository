@@ -706,7 +706,7 @@ const u8 gKangaskhanPokedexText[] = _(
 const u8 gKangaskhanPokedexTextUnused[] = _("");
 
 const u8 gHorseaPokedexText[] = _(
-	"I'd like one Seahorse, hold the Sea.");
+	"Evil and intimidating horsea");
 
 const u8 gHorseaPokedexTextUnused[] = _("");
 
@@ -2685,7 +2685,9 @@ const u8 gDittoMewPokedexText[] = _(
 	"haha gottem");
 
 const u8 gAlcremiePokedexText[] = _(
-	"Ooh, this one's got a chocolate shell!");
+	"When ALCREMIE is content, the cream it\n"
+	"secretes becomes sweeter and richer.\n"
+	"(That's the vanilla entry)");
 
 const u8 gYoshiPokedexText[] = _(
     "Yoshi!\n"

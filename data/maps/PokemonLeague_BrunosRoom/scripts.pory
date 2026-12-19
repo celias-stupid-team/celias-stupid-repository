@@ -110,6 +110,11 @@ mapscripts PokemonLeague_BrunosRoom_MapScripts {
 		if(flag(FLAG_DEFEATED_BRUNO)) {
 			call(PokemonLeague_BrunosRoom_EventScript_SetDoorOpen)
 		}
+		if(flag(FLAG_POST_GAME) && !flag(FLAG_BEAT_MASTER_FOF)) {
+			setobjectxyperm(LOCALID_BRUNO, 13,0)
+		} else {
+			setflag(FLAG_TEMP_1)
+		}
 	} 
 	MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE: PokemonLeague_BrunosRoom_OnWarp
 	MAP_SCRIPT_ON_FRAME_TABLE [
@@ -180,4 +185,42 @@ script BrunoRoom_Oak {
 	"I'm so proud of you!\n"
 	"", MSGBOX_SIGN)
 
+}
+
+
+script BrunoRoom_NotOak {
+	msgbox(
+	"That's not OAK, silly!\n"
+	"", MSGBOX_SIGN)
+
+}
+
+
+script BrunosRoom_MasterFof {
+	lock
+	faceplayer
+	setflag(FLAG_BEAT_MASTER_FOF)
+	msgbox(
+	"MasterFoF: Oh duck, I'm late!\p"
+
+	"I waddled over as soon as I heard\n"
+	"you beat GARY\l"
+	"and LARRY\l"
+	"and JERRY\l"
+	"and HARRY\l"
+	"and BARRY\l"
+	"and PERRY\l"
+	"…{PAUSE 30}and OAK.\p"
+
+	"It's time to give you a show!\p"
+
+	"I padAIDE as PROF Oak's POKéMON!\n"
+	"", MSGBOX_DEFAULT)
+
+	
+	closemessage
+	delay(30)
+	call(BrunosRoom_OpenDoor)
+	release
+	end
 }

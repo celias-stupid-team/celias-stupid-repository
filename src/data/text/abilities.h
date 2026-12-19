@@ -216,7 +216,7 @@ const u8 *const gAbilityDescriptionPointers[ABILITIES_COUNT] =
     [ABILITY_NOODY] = COMPOUND_STRING("Whoops!"),
     [ABILITY_GOOD_AS_GOLD] = COMPOUND_STRING("Okay maybe not THAT good."),
     [ABILITY_CUTE_CH] = COMPOUND_STRING("He's been disarmed."),
-    [ABILITY_ILLUMIENATE] = COMPOUND_STRING("Does fucking nothing."),
+    [ABILITY_ILLUMIENATE] = COMPOUND_STRING("Literally useless."),
     [ABILITY_RED_GUARD] = COMPOUND_STRING("They can't attack at night."),
     [ABILITY_SCRAPPY] = COMPOUND_STRING("NORMAL and FIGHTING hit GHOST."),
     [ABILITY_PROTOSYNTHESIS] = COMPOUND_STRING("I eat sap."),
@@ -237,6 +237,7 @@ const u8 *const gAbilityDescriptionPointers[ABILITIES_COUNT] =
     [ABILITY_MATTRESS_TAG] = COMPOUND_STRING("Allows the foe to sleep if it wants."),
     [ABILITY_FLUFFY] = COMPOUND_STRING("Objectively the most huggable POKéMON"),
     [ABILITY_SPIKY] = COMPOUND_STRING("Objectively the least huggable POKéMON"),
+    [ABILITY_ROUNDPROOF] = COMPOUND_STRING("Immune to round-based moves."),
 
     
 };
@@ -345,7 +346,7 @@ const u8 gAbilityNames[ABILITIES_COUNT][ABILITY_NAME_LENGTH + 1] =
     [ABILITY_AS_ONE_MAGNEMITE] = _("AS ONE"),
     [ABILITY_BULLETPROOF] = _("BULLETPROOF"),
     [ABILITY_REVENGE] = _("REVENGE"),
-    [ABILITY_RECHARGE] = _("RECHARGE"),
+    [ABILITY_RECHARGE] = _("AURA"),
     [ABILITY_REVEALING_LIGHT] = _("{FONT_SMALL}REVEALING LIGHT"),
     [ABILITY_VICTOTY_STAR] = _("VICTORY STAR"),
     [ABILITY_AS_ONE_BULBASAUR] = _("AS ONE"),
@@ -392,6 +393,7 @@ const u8 gAbilityNames[ABILITIES_COUNT][ABILITY_NAME_LENGTH + 1] =
     [ABILITY_MATTRESS_TAG] = _("{FONT_SMALL}MATTRESS TAG"),
     [ABILITY_FLUFFY] = _("FLUFFY"),
     [ABILITY_SPIKY] = _("SPIKY"),
+    [ABILITY_ROUNDPROOF] = _("ROUNDPROOF"),
 
     
 };

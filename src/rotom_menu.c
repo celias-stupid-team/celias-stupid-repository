@@ -2073,6 +2073,8 @@ static u8 SaveSavingMessageCallback(void)
 {
     if(gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_FOUR_ISLAND) && gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_FOUR_ISLAND)) 
     {
+                RunScriptImmediately(CommonScript_UseShampoo);
+
         ShowSaveMessage(gText_SavingALotOfDataDontTurnOffThePower, SaveDoSaveCallback);
 
     } else
@@ -2931,6 +2933,7 @@ static void FieldMoveFunc_Cut(void)
 
 static bool32 SetupFunc_Fly(void)
 {
+    FlagClear(FLAG_CSR_SPEEDRUN_CAVE);
     if (!FlagGet(FLAG_BADGE04_GET))
     {
         sRotomStartMenu->rotomMoveMsgID = ROTOM_MSG_NO_BADGE;

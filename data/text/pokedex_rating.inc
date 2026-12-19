@@ -575,7 +575,7 @@ PokedexRating_Text_HintMagnalone::
 
 
 PokedexRating_Text_HintDoduo::
-	.string "ROUTE 7 has a wild POKéMON\n"
+	.string "ROUTE 8 has a wild POKéMON\n"
 	.string "you never caught.\p"
 	.string "Be sure to go back for it!\n$"
 
@@ -751,7 +751,7 @@ PokedexRating_Text_HintAmoongus::
 	.string "wonderful POKé BALLS.\p"
 	.string "Have you been able to get his\n"
 	.string "attention?\l"
-	.string "Maybe he's selling something good.$"
+	.string "Maybe surrounding rooms will help.$"
 
 
 PokedexRating_Text_HintRhydon::
@@ -769,19 +769,19 @@ PokedexRating_Text_HintChansey::
 	.string "a POKéMON?$"
 
 PokedexRating_Text_HintHorsea::
-	.string "The more you pay attention to your\n"
-	.string "POKéDEX, the more you'll be able\l"
-	.string "to gleam from it.\p"
-	.string "Look past your immediate objective\n"
-	.string "and try to see the bigger picture.\l"
-	.string "You can learn more than you think.$"
-
-PokedexRating_Text_HintDragonite::
 	.string "Your POKéDEX has many valuable\n"
 	.string "features.\p"
 	.string "Did you know you can check the\n"
 	.string "AREA where a POKéMON can be found?\l"
 	.string "Be sure to check it often!$"
+
+PokedexRating_Text_HintDragonite::
+	.string "The more you pay attention to your\n"
+	.string "POKéDEX, the more you'll be able\l"
+	.string "to glean from it.\p"
+	.string "Look past your immediate objective\n"
+	.string "and try to see the bigger picture.\l"
+	.string "You can learn more than you think.$"
 
 PokedexRating_Text_HintYoshi::
 	.string "The DMCA said they'd kept an ITEM\n"
@@ -902,7 +902,7 @@ PokedexRating_Text_HintSolaceon::
 PokedexRating_Text_HintHoopa::
 	.string "There's legends of a POKéMON so\n"
 	.string "powerful, it had to be Sealed away.\p"
-	.string "How might you go about destroying the\n"
+	.string "How might you go about BREAKING the\n"
 	.string "Seal and unleashing it?$"
 
 
@@ -946,6 +946,14 @@ PokedexRating_Text_HintArticuno::
 	.string "how to do that?\p"
 	.string "Maybe you can trick him and learn\n"
 	.string "the secret yourself?$"
+
+PokedexRating_Text_HintKaylee::
+	.string "In ONE ISLAND, you found a bunch of\n"
+	.string "dancers trying to hatch an EGG.\l"
+	.string "The dancers all shared one trait.\p"
+	.string "What did they have in common, and\n"
+	.string "what do you have that fits that\l"
+	.string "pattern?$"
 
 PokedexRating_Text_HintVaporeon::
 	.string "MOLTRES evolve with a FIRE STONE?\n"

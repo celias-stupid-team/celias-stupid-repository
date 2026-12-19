@@ -317,6 +317,7 @@ gBattleScriptsForMoveEffects::
 	.4byte BattleScript_EffectSleepHit		         @ EFFECT_SLEEP_HIT
 	.4byte BattleScript_EffectImakuni                @ EFFECT_IMAKUNI
 	.4byte BattleScript_EffectHitMessage             @ EFFECT_HIT_MESSAGE
+	.4byte BattleScript_EffectFishure				 @ EFFECT_FISHURE
 	
 
 BattleScript_End::
@@ -898,7 +899,9 @@ BattleScript_EffectConversion::
 
 BattleScript_EffectFlinchHit::
 	setmoveeffect MOVE_EFFECT_FLINCH
-	goto BattleScript_EffectHit
+	setword gBattleMoveDamage, 40
+	adjustsetdamage
+	goto BattleScript_HitFromAtkAnimation
 
 BattleScript_EffectRestoreHp::
 	attackcanceler
@@ -2573,6 +2576,17 @@ BattleScript_EffectNaturePower::
 	pause B_WAIT_TIME_SHORT
 	callterrainattack
 	printstring STRINGID_NATUREPOWERTURNEDINTO
+	waitmessage B_WAIT_TIME_LONG
+	return
+
+BattleScript_EffectFishure::
+	attackcanceler
+	attackstring
+	pause B_WAIT_TIME_SHORT
+	attackanimation
+	waitanimation
+	callbiteattack
+	printstring STRINGID_FISHURE
 	waitmessage B_WAIT_TIME_LONG
 	return
 
@@ -4619,6 +4633,7 @@ BattleScript_IntimidateActivationAnimLoop::
 	jumpifstatus2 BS_TARGET, STATUS2_SUBSTITUTE, BattleScript_IntimidateFail
 	jumpifability BS_TARGET, ABILITY_CLEAR_BODY, BattleScript_IntimidateAbilityFail
 	jumpifability BS_TARGET, ABILITY_FREE_SHINY, BattleScript_IntimidateAbilityFail
+	jumpifability BS_TARGET, ABILITY_RECHARGE, BattleScript_IntimidateAbilityFail
 
 	jumpifability BS_TARGET, ABILITY_HYPER_CUTTER, BattleScript_IntimidateAbilityFail
 	jumpifability BS_TARGET, ABILITY_WHITE_SMOKE, BattleScript_IntimidateAbilityFail
@@ -5276,7 +5291,6 @@ BattleScript_EffectDoNothing::
 BattleScript_SetLatiasPokedexFlags::
 	setpokedexflag SPECIES_LATIAS, FLAG_SET_SEEN
 	setpokedexflag SPECIES_LATIAS, FLAG_SET_CAUGHT
-	setpokedexflag SPECIES_LATIAS, FLAG_SET_OBTAINABLE
 	goto BattleScript_MoveEnd
 
 BattleScript_CreateTM07::
@@ -5665,8 +5679,6 @@ BattleScript_EffectShadowShield::
 	setshadowshield
 	attackanimation
 	waitanimation
-	printfromtable gProtectLikeUsedStringIds
-	waitmessage B_WAIT_TIME_LONG
 	goto BattleScript_MoveEnd
 
 BattleScript_TrainerSlideAfterDefeat::
@@ -5774,8 +5786,7 @@ BattleScript_10000VoltsSetUp::
 	printstring STRINGID_EMPTYSTRING3
 	waitmessage 1
 	playanimation BS_ATTACKER, B_ANIM_CHARGE_TURN
-	printstring STRINGID_PKMNISCHARGINGENERGY
-	waitmessage B_WAIT_TIME_LONG
+	waitmessage B_WAIT_TIME_SHORT
 	end2
 
 BattleScript_Effect10kVolts::

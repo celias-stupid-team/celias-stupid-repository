@@ -45,7 +45,7 @@
 
 #define FLAG_LASS_MAZE               0x020
 #define FLAG_READY_TO_TRIGGER_GLITCH_CITY               0x021
-#define FLAG_0x022               0x022
+#define FLAG_CUT_DAISY               0x022
 #define FLAG_0x023               0x023
 #define FLAG_0x024               0x024
 #define FLAG_0x025               0x025
@@ -529,9 +529,9 @@
 #define FLAG_SKY_TOWER_BILL           0x1DE
 #define FLAG_SKY_TOWER_MONEY_ORB                0x1DF
 #define FLAG_RAT_GUY_EVOLVED  0x1E0
-#define FLAG_0x1E1         0x1E1
-#define FLAG_0x1E2            0x1E2
-#define FLAG_0x1E3      0x1E3
+#define FLAG_CUT_GUNTHER         0x1E1
+#define FLAG_BEAT_MASTER_FOF            0x1E2
+#define FLAG_HORSEA_MARKED_OBTAINABLE      0x1E3
 #define FLAG_SHINY_GOLDEEN_FOUND     0x1E4
 #define FLAG_DEFEATED_DMCA_KOGA            0x1E5
 #define FLAG_RECEIVED_MESPRIT 0x1E6
@@ -1338,9 +1338,9 @@
 #define FLAG_SHINY_CATERPIE_SPAWNS               0x4D5
 #define FLAG_SHINY_NIDOTRAN_SPAWNS               0x4D6
 #define FLAG_GOT_SHINY_ZUBAT               0x4D7
-#define FLAG_0x4D8               0x4D8
-#define FLAG_0x4D9               0x4D9
-#define FLAG_0x4DA               0x4DA
+#define FLAG_READ_THE_GUORL               0x4D8
+#define FLAG_TRIED_QUESTIONNAIRE               0x4D9
+#define FLAG_FOUND_KAYLEE               0x4DA
 #define FLAG_0x4DB               0x4DB
 #define FLAG_0x4DC               0x4DC
 #define FLAG_0x4DD               0x4DD

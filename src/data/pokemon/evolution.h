@@ -16,7 +16,9 @@ const struct Evolution gEvolutionTable[NUM_SPECIES][EVOS_PER_MON] =
 
     [SPECIES_WEEDLE]     = {{EVO_LEVEL,  7, SPECIES_KAKUNA}},
     [SPECIES_KAKUNA]     = {{EVO_LEVEL, 10, SPECIES_COMBEE}},
-    [SPECIES_COMBEE]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},                 
+    
+    [SPECIES_COMBEE]     = {{EVO_LEVEL, 55, SPECIES_KRABBY},
+                            {EVO_ITEM, ITEM_DAWN_STONE, SPECIES_MEOWTH}},                 
 
     [SPECIES_PIDGEY]     = {{EVO_LEVEL, 18, SPECIES_PIDGEOTTO}},
     [SPECIES_PIDGEOTTO]  = {{EVO_LEVEL, 20, SPECIES_PIDGEOT}},
@@ -30,7 +32,8 @@ const struct Evolution gEvolutionTable[NUM_SPECIES][EVOS_PER_MON] =
     [SPECIES_SEVIPER]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
 
     [SPECIES_SANDSHREW]  = {{EVO_LEVEL, 20, SPECIES_SANDSLASH},
-                            {EVO_ITEM, ITEM_RAT_STONE, SPECIES_MEOWTH}},
+                        //    {EVO_ITEM, ITEM_RAT_STONE, SPECIES_MEOWTH}
+                        },
 
     [SPECIES_NIDORAN_F]  = {{EVO_LEVEL, 16, SPECIES_NIDORINO}},
     [SPECIES_NIDORINA]   = {{EVO_ITEM, ITEM_DAWN_STONE, SPECIES_NIDOQUEEN}},
@@ -44,7 +47,8 @@ const struct Evolution gEvolutionTable[NUM_SPECIES][EVOS_PER_MON] =
     [SPECIES_ZUBAT]      = {{EVO_ITEM, ITEM_W_EMBLEM, SPECIES_WOOBAT}}, //Zubat evolves from the Seafoam Island quest
 
     [SPECIES_RAICHU]     = {{EVO_TRADE, 0, SPECIES_MEOWTH},
-                            {EVO_ITEM, ITEM_RAT_STONE, SPECIES_MEOWTH}},
+                        //    {EVO_ITEM, ITEM_RAT_STONE, SPECIES_MEOWTH}
+                        },
 
     [SPECIES_PARAS]      = {{EVO_ITEM, ITEM_SUN_STONE, SPECIES_PARASECT}},
 
@@ -107,7 +111,7 @@ const struct Evolution gEvolutionTable[NUM_SPECIES][EVOS_PER_MON] =
     [SPECIES_DRAGONITE]  = {{EVO_ITEM, ITEM_SUPER_SCOPE, SPECIES_YOSHI},
                             {EVO_ITEM, ITEM_SCOPE_CREEP, SPECIES_YOSHI},},
     
-    [SPECIES_YOSHI]    = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
+    //[SPECIES_YOSHI]    = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
 
     
     [SPECIES_GOLDEEN]    = {{EVO_LEVEL, 20, SPECIES_SEAKING},
@@ -121,7 +125,7 @@ const struct Evolution gEvolutionTable[NUM_SPECIES][EVOS_PER_MON] =
                             {EVO_ITEM, ITEM_DAWN_STONE, SPECIES_SYLVEON},
                             {EVO_ITEM, ITEM_SOUL_DEW, SPECIES_LATIAS},
                             {EVO_ITEM, ITEM_LEAF_STONE, SPECIES_EEVEE},
-                            {EVO_ITEM, ITEM_RAT_STONE, SPECIES_EEVEE},
+                           // {EVO_ITEM, ITEM_RAT_STONE, SPECIES_EEVEE},
                             {EVO_ITEM, ITEM_FIRE_STONE, SPECIES_EEVEE},
                             {EVO_ITEM, ITEM_SUN_STONE, SPECIES_EEVEE}},
 
@@ -137,7 +141,9 @@ const struct Evolution gEvolutionTable[NUM_SPECIES][EVOS_PER_MON] =
 
 
     [SPECIES_MISSINGNO]  = {{EVO_TRADE, 0, SPECIES_ALAKAZAM},
-                            {EVO_LEVEL_ON_LOCATION, MAP_LAVENDER_TOWN, SPECIES_KANGASKHAN}},  
+    
+                            {EVO_LEVEL_ON_LOCATION, MAP_LAVENDER_TOWN, SPECIES_KANGASKHAN},
+                            {EVO_IN_LAVENDER, MAP_LAVENDER_TOWN, SPECIES_KANGASKHAN}},  
                                         //TODO
     [SPECIES_GIMMIGHOUL]  = {{EVO_LEVEL, 1, SPECIES_GHOLDENGO}}, 
     
@@ -255,7 +261,7 @@ const struct Evolution gEvolutionTable[NUM_SPECIES][EVOS_PER_MON] =
     [SPECIES_BUTTERFREE]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
     [SPECIES_PRIMEAPE]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
     [SPECIES_SANDSLASH]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
-    [SPECIES_PIKABLU]     = {{EVO_ITEM, ITEM_RAT_STONE, SPECIES_MEOWTH}},
+    [SPECIES_PIKABLU]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
     [SPECIES_JIGGLYPUFF_ABOVE]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
     [SPECIES_JIGGLYPUFF]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
     [SPECIES_NIDOQUEEN]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
@@ -296,14 +302,17 @@ const struct Evolution gEvolutionTable[NUM_SPECIES][EVOS_PER_MON] =
     [SPECIES_GOLURK]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
     //[SPECIES_BIDOOF]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
     [SPECIES_MUK]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
-    [SPECIES_AMPHAROS]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
+    
+    [SPECIES_AMPHAROS]     = {{EVO_ITEM, ITEM_PRETTY_HAIR, SPECIES_AMPHAROS_MEGA}},
+
+
     [SPECIES_SMEARGLE]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
     [SPECIES_GOLEM]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
     [SPECIES_TRUBBISH]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
     [SPECIES_HITMONCHIN]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
     [SPECIES_RHYDON]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
     [SPECIES_PERSIAN]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
-    [SPECIES_CHANSEY]     = {{EVO_LEVEL, 1, SPECIES_SPEAROW}},
+    [SPECIES_CHANSEY]     = {{EVO_LEVEL, 35, SPECIES_SPEAROW}},
     //[SPECIES_JYNX]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
     [SPECIES_PINSIR]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},
     [SPECIES_TAUROS]     = {{EVO_LEVEL, 55, SPECIES_KRABBY}},

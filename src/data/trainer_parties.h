@@ -732,13 +732,13 @@ static const struct TrainerMonNoItemDefaultMoves sParty_LassJulia[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_LassKay[] = {
     {
         .iv = 0,
-        .lvl = 19,
+        .lvl = 17,
         .species = SPECIES_MEOWTH,
         .moves = {MOVE_NUZZLE, MOVE_NONE, MOVE_NONE, MOVE_NONE},
     },
     {
         .iv = 0,
-        .lvl = 19,
+        .lvl = 17,
         .species = SPECIES_SYLVEON,
         .moves = {MOVE_HYPER_VOICE, MOVE_NONE, MOVE_NONE, MOVE_NONE},
     },
@@ -5171,7 +5171,7 @@ static const struct TrainerMonItemCustomMoves sParty_EliteFourLance[] = {
         .lvl = 18,
         .species = SPECIES_WINGULL,
         .heldItem = ITEM_NONE,
-        .moves = {MOVE_SUPERSONIC, MOVE_WATER_GUN, MOVE_WING_ATTACK, MOVE_NONE},
+        .moves = {MOVE_WING_ATTACK, MOVE_NONE, MOVE_NONE, MOVE_NONE},
     },
     {
         .iv = 250,
@@ -5261,12 +5261,6 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderKoga[] = {
         .lvl = 37,
         .species = SPECIES_MR_MIME,
         .moves = {MOVE_REFLECT_2, MOVE_NONE, MOVE_NONE, MOVE_NONE},
-    },
-    {
-        .iv = 0,
-        .lvl = 55,
-        .species = SPECIES_WEEZING_ALOLA,
-        .moves = {MOVE_SELF_DESTRUCT, MOVE_NONE, MOVE_NONE, MOVE_NONE},
     },
 };
 
@@ -10342,7 +10336,7 @@ static const struct TrainerMonItemCustomMoves sParty_HyperDrill[] = {
         .lvl = 14,
         .heldItem = ITEM_NONE,
         .species = SPECIES_DUDUNSPARCE,
-        .moves = {MOVE_BODY_SLAM, MOVE_NONE, MOVE_NONE, MOVE_NONE}
+        .moves = {MOVE_ROUNDEN, MOVE_NONE, MOVE_NONE, MOVE_NONE}
     },
     {
         .iv = 0,
@@ -10356,7 +10350,7 @@ static const struct TrainerMonItemCustomMoves sParty_HyperDrill[] = {
         .lvl = 14,
         .heldItem = ITEM_NONE,
         .species = SPECIES_PORYGON22,
-        .moves = {MOVE_ROUNDEN, MOVE_NONE, MOVE_NONE, MOVE_NONE}
+        .moves = {MOVE_IRON_TAILS, MOVE_NONE, MOVE_NONE, MOVE_NONE}
     },
 };
 static const struct TrainerMonItemCustomMoves sParty_BerriedAlive[] = {
@@ -10527,7 +10521,7 @@ static const struct TrainerMonItemCustomMoves sParty_YamaskGuy[] = {
         .lvl = 30, // required for higher HP
         .heldItem = ITEM_NONE,
         .species = SPECIES_YAMASK,
-        .moves = {MOVE_TACKLE, MOVE_NONE, MOVE_NONE, MOVE_NONE}
+        .moves = {MOVE_DOUBLE_EDGE, MOVE_NONE, MOVE_NONE, MOVE_NONE}
     },
 };
 
